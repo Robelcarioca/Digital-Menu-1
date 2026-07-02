@@ -1,0 +1,63 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/cormorant-garamond/600.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background: #f7f4ef;
+  color: #1f1819;
+}
+
+.dark body {
+  background: #151011;
+  color: #fff8f2;
+}
+
+.marble {
+  background-color: #f8f5f1;
+  background-image:
+    linear-gradient(115deg, rgba(255,255,255,.96), rgba(245,240,233,.88)),
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.9), transparent 24%),
+    radial-gradient(circle at 75% 0%, rgba(165,22,36,.11), transparent 26%),
+    repeating-linear-gradient(125deg, rgba(125,105,91,.055) 0 1px, transparent 1px 28px);
+}
+
+.dark .marble {
+  background-color: #181113;
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(165,22,36,.18), transparent 26%),
+    linear-gradient(135deg, rgba(28,20,21,.96), rgba(13,10,11,.96));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
